@@ -12,13 +12,15 @@ Note:
 | ------- | ------- | ----------- | ------ |
 | /afk | None | Marks you as away-from-keyboard. | `/afk` |
 | /ignore | None | Ignore messages from targeted players. | `/ignore <player>` |
-| /message | /msg | Send a private message to a player. | `/message <player> <message>` |
+| /message | /msg, /whisper, /w, /tell | Send a private message to a player. | `/msg <player> <message>` |
+| /reply | /r | Sends a private reply back to the last person to message the player. | `/reply <message>` |
 | /playtime | None | Shows the playtime of a player. | `/playtime [player]` |
 | /seen | None | Shows the last logout time of a player. | `/seen <player>` |
 | /socialspy | None | Enables the monitoring of private messages. | `/socialspy [enable\|disable]` |
 | /tpa | None | Sends a teleport request to a player. | `/tpa <player>` |
 | /tpahere | None | Requests a player to teleport to you. | `/tpahere <player>` |
-| /tpaccept | None | Accepts a teleport request. | `/tpaccept` |
+| /tpaccept | /tpyes | Accepts a teleport request. | `/tpaccept` |
+| /tpdeny| /tpno | Denies a teleport request. | `/tpdeny` |
 | /tphere | None | Teleports a player to you. | `/tphere <player>` |
 | /tpoffline | None | Teleports to an offline player's last location. | `/tpoffline <player>` |
 
@@ -46,10 +48,10 @@ Note:
 
 | Command | Aliases | Description | Syntax |
 | ------- | ------- | ----------- | ------ |
-| /ascend | /asc | Moves you up one level. | `/ascend` |
-| /checktime | /time | Checks the current game time. | `/checktime` |
+| /ascend | None | Moves you up one level. | `/ascend` |
+| /ctime | None | Checks the current game time. | `/checktime` |
 | /clearinventory | /ci | Clears your inventory. | `/clearinventory [player]` |
-| /descend | /desc | Moves you down one level. | `/descend` |
+| /descend | None | Moves you down one level. | `/descend` |
 | /disposal | None | Opens a virtual trash can. | `/disposal` |
 | /enderchest | /ec | Opens your ender chest. | `/enderchest [player]` |
 | /feed | None | Replenishes your food bar. | `/feed [player]` |
@@ -61,4 +63,4 @@ Note:
 | /heal | None | Replenishes your health bar. | `/heal [player]` |
 | /speed | None | Adjusts your fly/walk speed. | `/speed <speed> [player]` |
 | /top | None | Teleports you to the highest block at your current position. | `/top` |
-| /workbench | /wb | Opens a virtual workbench. | `/workbench` |
+| /workbench | /craft | Opens a virtual workbench. | `/workbench` |
