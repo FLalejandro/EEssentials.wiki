@@ -8,13 +8,13 @@ These commands involve interactions between players or aspects that affect only 
 | ------- | ---------- | ----------- |
 | AFK | eessentials.afk | Allows access to the /afk command |
 | IGNORE | eessentials.ignore | Allows access to the /ignore command |
-| MESSAGE | N/A | |
+| MESSAGE |eessentials.msg | Allows access to the /msg and /reply commands |
 | PLAYTIME | eessentials.playtime.self - eessentials.playtime.other | Allows access to the /playtime command |
 | SEEN | eessentials.seen | Allows access to the /seen command |
 | SOCIAL SPY | eessentials.socialspy | Allows access to the /socialspy command |
 | TPA | eessentials.tpa | Allows access to the /tpa command |
+| TPACCEPT | eessentials.tpa | Allows access to the /tpaccept command |
 | TPAHERE | eessentials.tpahere | Allows access to the /tpahere command |
-| TPACCEPT | N/A | |
 | TPHERE | eessentials.tphere | Allows access to the /tphere command |
 | TPOFFLINE | eessentials.tpoffline | Allows access to the /tpoffline command |
 
@@ -24,10 +24,11 @@ These commands manage homes and spawn points within the game.
 
 | Command | Permission | Description |
 | ------- | ---------- | ----------- |
-| BACK | eessentials.back.self - eessentials.back.other | |
-| SETHOME | N/A | |
-| DELHOME | N/A | |
-| HOME | eessentials.home.other | Allows access to teleport to other player's homes |
+| BACK | eessentials.back.self - eessentials.back.other | Allows access to the /back command |
+| SETHOME | eessentials.sethome | Allows access to /sethome command |
+| DELHOME | eessentials.delhome | Allows access to /delhome command |
+| HOME | eessentials.home.self | Allows players to list and teleport to their homes |
+| HOME: | eessentials.home.other | Allows access to teleport to other player's homes |
 | SETSPAWN | eessentials.setspawn | Allows access to the /setspawn command |
 | SPAWN | eessentials.spawn.self - eessentials.spawn.other | Allows access to the /spawn command |
 
@@ -61,7 +62,7 @@ General commands for various utilities and features within the game.
 | GAMEMODE ALIASES: Spectator | eessentials.gamemode.spectator | Allows access to the /gms command |
 | GAMEMODE ALIASES: Survival | eessentials.gamemode.survival | Allows access to the /gmsp command |
 | HEAL | eessentials.heal.self - eessentials.heal.other | Allows access to the /heal command |
-| SPEED | eessentials.user.speed.fly | Allows access to the /speed command (for Fly) |
+| SPEED | eessentials.speed.set | Allows access to the /speed command  |
 | TOP | eessentials.top | Allows access to the /top command |
 | WORKBENCH | eessentials.workbench | Allows access to the /workbench command |
 
@@ -72,3 +73,4 @@ These are permissions that stand alone and are not directly tied to specific com
 | Standalone Permissions | Permission | Description |
 | ---------------------- | ---------- | ----------- |
 | UNIGNORABLE | eessentials.unignorable | Prevents any player from being able to ignore you. |
+| HOMES QUANTITY | eessentials.homes.# | Replace # with the number of homes you want a group/player to have. |
