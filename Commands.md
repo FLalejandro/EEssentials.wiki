@@ -2,7 +2,7 @@
 
 This guide provides a comprehensive list of commands available in our mod, including their aliases, descriptions, and syntax. 
 
-## Note:
+Note:
 - For some commands, the `[player]` is optional; if omitted, the command applies to you.
 - Square brackets `[]` denote optional parameters, while angle brackets `<>` denote required parameters.
 
