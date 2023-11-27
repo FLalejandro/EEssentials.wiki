@@ -49,7 +49,7 @@ Note:
 | Command | Aliases | Description | Syntax |
 | ------- | ------- | ----------- | ------ |
 | /ascend | None | Moves you up one level. | `/ascend` |
-| /ctime | None | Checks the current game time. | `/checktime` |
+| /time | None | Checks the current world time. | `/time` |
 | /clearinventory | /ci | Clears your inventory. | `/clearinventory [player]` |
 | /descend | None | Moves you down one level. | `/descend` |
 | /disposal | None | Opens a virtual trash can. | `/disposal` |
