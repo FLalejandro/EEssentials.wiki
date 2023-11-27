@@ -35,7 +35,7 @@ Note:
 | /setspawn | None | Sets the spawn point at your current location. | `/setspawn` |
 | /spawn | None | Teleports you to the spawn point. | `/spawn` |
 
-## Warp Commands
+## Warp and RTP Commands
 
 | Command | Aliases | Description | Syntax |
 | ------- | ------- | ----------- | ------ |
@@ -43,15 +43,16 @@ Note:
 | /delwarp | None | Deletes the specified warp. | `/delwarp <name>` |
 | /warp | None | Teleports you to a warp point. | `/warp <name>` |
 | /warps | None | Lists all available warp points. | `/warps` |
+| /randomteleport | /rtp | Randomly Teleports the player. | `/randomteleport` |
 
 ## Utility Commands
 
 | Command | Aliases | Description | Syntax |
 | ------- | ------- | ----------- | ------ |
-| /ascend | None | Moves you up one level. | `/ascend` |
+| /ascend | /asc | Moves you up one level. | `/ascend` |
 | /time | None | Checks the current world time. | `/time` |
 | /clearinventory | /ci | Clears your inventory. | `/clearinventory [player]` |
-| /descend | None | Moves you down one level. | `/descend` |
+| /descend | /desc | Moves you down one level. | `/descend` |
 | /disposal | None | Opens a virtual trash can. | `/disposal` |
 | /enderchest | /ec | Opens your ender chest. | `/enderchest [player]` |
 | /feed | None | Replenishes your food bar. | `/feed [player]` |
@@ -60,7 +61,9 @@ Note:
 | /gmc | None | Sets game mode to Creative. | `/gmc [player]` |
 | /gms | None | Sets game mode to Survival. | `/gms [player]` |
 | /gmsp | None | Sets game mode to Spectator. | `/gmsp [player]` |
+| /hat | None | Equips the item in hand into a player's helmet slot | `/hat` |
 | /heal | None | Replenishes your health bar. | `/heal [player]` |
 | /speed | None | Adjusts your fly/walk speed. | `/speed <speed> [player]` |
+| /smite | None | Summons lightning on the target. | `/smite [player}` |
 | /top | None | Teleports you to the highest block at your current position. | `/top` |
 | /workbench | /craft | Opens a virtual workbench. | `/workbench` |
