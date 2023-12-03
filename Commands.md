@@ -43,7 +43,7 @@ Note:
 | /delwarp | None | Deletes the specified warp. | `/delwarp <name>` |
 | /warp | None | Teleports you to a warp point. | `/warp <name>` |
 | /warps | None | Lists all available warp points. | `/warps` |
-| /randomteleport | /rtp | Randomly Teleports the player. | `/randomteleport` |
+| /randomteleport | /rtp | Randomly teleports the player. | `/randomteleport` |
 
 ## Utility Commands
 
@@ -64,6 +64,6 @@ Note:
 | /hat | None | Equips the item in hand into a player's helmet slot | `/hat` |
 | /heal | None | Replenishes your health bar. | `/heal [player]` |
 | /speed | None | Adjusts your fly/walk speed. | `/speed <speed> [player]` |
-| /smite | None | Summons lightning on the target. | `/smite [player}` |
+| /smite | None | Summons lightning on the target. | `/smite [player]` |
 | /top | None | Teleports you to the highest block at your current position. | `/top` |
 | /workbench | /craft | Opens a virtual workbench. | `/workbench` |
