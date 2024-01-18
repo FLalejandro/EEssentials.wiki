@@ -76,3 +76,4 @@ These are permissions that stand alone and are not directly tied to specific com
 | ---------------------- | ---------- | ----------- |
 | UNIGNORABLE | eessentials.unignorable | Prevents any player from being able to ignore you. |
 | HOMES QUANTITY | eessentials.homes.# | Replace # with the number of homes you want a group/player to have. |
+| TEXT COMMANDS | eessentials.textcommand.<filename> | Replace <filename> with the name of the file you want a player to use |
