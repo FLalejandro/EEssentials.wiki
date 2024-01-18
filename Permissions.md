@@ -62,6 +62,8 @@ General commands for various utilities and features within the game.
 | GAMEMODE ALIASES: Spectator | eessentials.gamemode.spectator | Allows access to the /gms command |
 | GAMEMODE ALIASES: Survival | eessentials.gamemode.survival | Allows access to the /gmsp command |
 | HEAL | eessentials.heal.self - eessentials.heal.other | Allows access to the /heal command |
+| INVSEE | eessentials.invsee.edit - eessentials.invsee.view | Allows access to edit/view other player's inventories |
+| RELOAD | eessentials.reload | Allows access to the /reload command |
 | SPEED | eessentials.speed.set | Allows access to the /speed command  |
 | TOP | eessentials.top | Allows access to the /top command |
 | WORKBENCH | eessentials.workbench | Allows access to the /workbench command |
