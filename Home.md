@@ -1,4 +1,4 @@
-Welcome to the EEssentials wiki!
+# Welcome to the EEssentials wiki!
 
 ***
 
