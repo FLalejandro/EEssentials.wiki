@@ -49,6 +49,7 @@ General commands for various utilities and features within the game.
 
 | Command | Permission | Description |
 | ------- | ---------- | ----------- |
+| ANVIL | eessentials.anvil | Allows access to the /anvil command |
 | ASCEND | eessentials.ascend | Allows access to the /ascend command |
 | CHECKTIME | eessentials.time | Allows access to the /time command |
 | CLEARINVENTORY | eessentials.clearinventory.self - eessentials.clearinventory.other | Allows access to the /clearinventory command |
@@ -61,10 +62,13 @@ General commands for various utilities and features within the game.
 | GAMEMODE ALIASES: Creative | eessentials.gamemode.creative | Allows access to the /gmc command |
 | GAMEMODE ALIASES: Spectator | eessentials.gamemode.spectator | Allows access to the /gms command |
 | GAMEMODE ALIASES: Survival | eessentials.gamemode.survival | Allows access to the /gmsp command |
+| GRINDSTONE | eessentials.grindstone | Allows access to the /grindstone command |
 | HEAL | eessentials.heal.self - eessentials.heal.other | Allows access to the /heal command |
 | INVSEE | eessentials.invsee.edit - eessentials.invsee.view | Allows access to edit/view other player's inventories |
 | RELOAD | eessentials.reload | Allows access to the /reload command |
 | SPEED | eessentials.speed.set | Allows access to the /speed command  |
+| SMITHING | eessentials.smithing | Allows access to the /smithing command |
+| STONECUTTER | eessentials.stonecutter | Allows access to the /stonecutter command |
 | TOP | eessentials.top | Allows access to the /top command |
 | WORKBENCH | eessentials.workbench | Allows access to the /workbench command |
 
