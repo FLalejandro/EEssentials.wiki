@@ -50,6 +50,7 @@ Note:
 | Command | Aliases | Description | Syntax |
 | ------- | ------- | ----------- | ------ |
 | /ascend | /asc | Moves you up one level. | `/ascend` |
+| /anvil | None | Opens a virtual anvil. | `/anvil` |
 | /clearinventory | /ci | Clears your inventory. | `/clearinventory [player]` |
 | /descend | /desc | Moves you down one level. | `/descend` |
 | /disposal | None | Opens a virtual trash can. | `/disposal` |
@@ -60,12 +61,15 @@ Note:
 | /gmc | None | Sets game mode to Creative. | `/gmc [player]` |
 | /gms | None | Sets game mode to Survival. | `/gms [player]` |
 | /gmsp | None | Sets game mode to Spectator. | `/gmsp [player]` |
+| /grindstone | None | Opens a virtual grindstone | `/grindstone |
 | /hat | None | Equips the item in hand into a player's helmet slot | `/hat` |
 | /heal | None | Replenishes your health bar. | `/heal [player]` |
 | /invsee | None | Open up a player's inventory | `/invsee <player>` |
 | /reload | None | Reloads config and lang. | `/reload` |
 | /speed | None | Adjusts your fly/walk speed. | `/speed <speed> [player]` |
 | /smite | None | Summons lightning on the target. | `/smite [player]` |
+| /smithing | None | Opens a virtual smithing table | `/smithing` |
+| /stonecutter | None | Opens a virtual stonecutter | `/stonecutter` |
 | /time | None | Checks the current world time. | `/time` |
 | /top | None | Teleports you to the highest block at your current position. | `/top` |
 | /workbench | /craft | Opens a virtual workbench. | `/workbench` |
