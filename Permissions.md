@@ -66,6 +66,7 @@ General commands for various utilities and features within the game.
 | HEAL | eessentials.heal.self - eessentials.heal.other | Allows access to the /heal command |
 | INVSEE | eessentials.invsee.edit - eessentials.invsee.view | Allows access to edit/view other player's inventories |
 | RELOAD | eessentials.reload | Allows access to the /reload command |
+| REPAIR | eessentials.repair | Allows access to the /repair command |
 | SPEED | eessentials.speed.set | Allows access to the /speed command  |
 | SMITHING | eessentials.smithing | Allows access to the /smithing command |
 | STONECUTTER | eessentials.stonecutter | Allows access to the /stonecutter command |
