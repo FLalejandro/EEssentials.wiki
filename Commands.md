@@ -61,7 +61,7 @@ Note:
 | /gmc | None | Sets game mode to Creative. | `/gmc [player]` |
 | /gms | None | Sets game mode to Survival. | `/gms [player]` |
 | /gmsp | None | Sets game mode to Spectator. | `/gmsp [player]` |
-| /grindstone | None | Opens a virtual grindstone | `/grindstone |
+| /grindstone | None | Opens a virtual grindstone | `/grindstone` |
 | /hat | None | Equips the item in hand into a player's helmet slot | `/hat` |
 | /heal | None | Replenishes your health bar. | `/heal [player]` |
 | /invsee | None | Open up a player's inventory | `/invsee <player>` |
