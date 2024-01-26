@@ -66,6 +66,7 @@ Note:
 | /heal | None | Replenishes your health bar. | `/heal [player]` |
 | /invsee | None | Open up a player's inventory | `/invsee <player>` |
 | /reload | None | Reloads config and lang. | `/reload` |
+| /repair | None | Repairs the item in your main hand | `/repair` |
 | /speed | None | Adjusts your fly/walk speed. | `/speed <speed> [player]` |
 | /smite | None | Summons lightning on the target. | `/smite [player]` |
 | /smithing | None | Opens a virtual smithing table | `/smithing` |
