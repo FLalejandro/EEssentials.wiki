@@ -80,5 +80,6 @@ These are permissions that stand alone and are not directly tied to specific com
 | Standalone Permissions | Permission | Description |
 | ---------------------- | ---------- | ----------- |
 | HOMES QUANTITY | eessentials.homes.# | Replace # with the number of homes you want a group/player to have. |
+| RTP BYPASS | eessentials.rtp.bypasscooldown | Bypasses the RTP Cooldown |
 | TEXT COMMANDS | eessentials.textcommand.{filename} | Replace {filename} with the name of the file you want a player to use. |
 | UNIGNORABLE | eessentials.unignorable | Prevents any player from being able to ignore you. |
