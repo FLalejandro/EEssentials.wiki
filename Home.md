@@ -10,7 +10,7 @@ EEssentials is a comprehensive Fabric mod for Minecraft 1.20.1 and higher, desig
 
 ## Compatibility with LuckPerms
 To ensure a smooth integration with LuckPerms, it's crucial to understand the behavior of wildcard permissions.
-- **Default Configuration**: With **`apply-sponge-implicit-wildcards`** set to **`true`**, granting a permission like **`eessentials.rtp`** will automatically include sub-permissions such as **`eessentials.rtp.bypass`**.
+- **Default Configuration**: With **`apply-sponge-implicit-wildcards`** set to **`true`**, granting a permission like **`eessentials.rtp`** will automatically include sub-permissions such as **`eessentials.rtp.bypasscooldown`**.
 
 - **Recommended Action**: If you prefer more granular control, set **`apply-sponge-implicit-wildcards`** to **`false`** in your **`luckperms.conf`**.
 
