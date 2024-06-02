@@ -8,7 +8,8 @@ These commands involve interactions between players or aspects that affect only 
 | ------- | ---------- | ----------- |
 | AFK | eessentials.afk | Allows access to the /afk command |
 | IGNORE | eessentials.ignore | Allows access to the /ignore command |
-| MESSAGE |eessentials.msg | Allows access to the /msg and /reply commands |
+| MESSAGE | eessentials.msg | Allows access to the /msg and /reply commands |
+| NEAR | eessentials.near | Allows access to the /near command |
 | PLAYTIME | eessentials.playtime.self - eessentials.playtime.other | Allows access to the /playtime command |
 | SEEN | eessentials.seen | Allows access to the /seen command |
 | SOCIAL SPY | eessentials.socialspy | Allows access to the /socialspy command |
@@ -55,6 +56,7 @@ General commands for various utilities and features within the game.
 | CLEARINVENTORY | eessentials.clearinventory.self - eessentials.clearinventory.other | Allows access to the /clearinventory command |
 | DESCEND | eessentials.descend | Allows access to the /descend command |
 | DISPOSAL | eessentials.disposal | Allows access to the /disposal command |
+| ENCHANT | eessentials.enchant.restricted - eessentials.enchant.unrestricted | Allows access to the /enchant and /unenchant command |
 | ENDERCHEST | eessentials.enderchest.self - eessentials.enderchest.other | Allows access to the /enderchest command |
 | FEED | eessentials.feed.self - eessentials.feed.other | Allows access to the /feed command |
 | FLY | eessentials.fly.self - eessentials.fly.other | Allows access to the /fly command |
@@ -62,15 +64,18 @@ General commands for various utilities and features within the game.
 | GAMEMODE ALIASES: Creative | eessentials.gamemode.creative | Allows access to the /gmc command |
 | GAMEMODE ALIASES: Spectator | eessentials.gamemode.spectator | Allows access to the /gms command |
 | GAMEMODE ALIASES: Survival | eessentials.gamemode.survival | Allows access to the /gmsp command |
+| GODMODE | eessentials.godmode.self - eessentials.godmode.other | Allows access to the /godmode command |
 | GRINDSTONE | eessentials.grindstone | Allows access to the /grindstone command |
 | HEAL | eessentials.heal.self - eessentials.heal.other | Allows access to the /heal command |
 | INVSEE | eessentials.invsee.edit - eessentials.invsee.view | Allows access to edit/view other player's inventories |
+| ITEM EDITOR | W.I.P |
 | RELOAD | eessentials.reload | Allows access to the /reload command |
 | REPAIR | eessentials.repair | Allows access to the /repair command |
 | SPEED | eessentials.speed.set | Allows access to the /speed command  |
 | SMITHING | eessentials.smithing | Allows access to the /smithing command |
 | STONECUTTER | eessentials.stonecutter | Allows access to the /stonecutter command |
 | TOP | eessentials.top | Allows access to the /top command |
+| UNALIVE | eessentials.unalive | Allows access to the /unalive command |
 | WORKBENCH | eessentials.workbench | Allows access to the /workbench command |
 
 ## Standalone Permissions
