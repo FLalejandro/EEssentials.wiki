@@ -13,6 +13,7 @@ Note:
 | /afk | None | Marks you as away-from-keyboard. | `/afk` |
 | /ignore | None | Ignore messages from targeted players. | `/ignore <player>` |
 | /message | /msg, /whisper, /w, /tell | Send a private message to a player. | `/msg <player> <message>` |
+| /near | None | Lists all the players near a player | `/near`|
 | /reply | /r | Sends a private reply back to the last person to message the player. | `/reply <message>` |
 | /playtime | None | Shows the playtime of a player. | `/playtime [player]` |
 | /seen | None | Shows the last logout time of a player. | `/seen <player>` |
@@ -54,6 +55,7 @@ Note:
 | /clearinventory | /ci | Clears your inventory. | `/clearinventory [player]` |
 | /descend | /desc | Moves you down one level. | `/descend` |
 | /disposal | None | Opens a virtual trash can. | `/disposal` |
+| /enchant | None | Enchants the item in your main hand | `/enchant [enchantment] [level]` |
 | /enderchest | /ec | Opens your ender chest. | `/enderchest [player]` |
 | /feed | None | Replenishes your food bar. | `/feed [player]` |
 | /fly | None | Toggles flight mode. | `/fly [player]` |
@@ -61,10 +63,12 @@ Note:
 | /gmc | None | Sets game mode to Creative. | `/gmc [player]` |
 | /gms | None | Sets game mode to Survival. | `/gms [player]` |
 | /gmsp | None | Sets game mode to Spectator. | `/gmsp [player]` |
+| /godmode | None | Makes the player invulnerable to all forms of damage | `/godmode [player]` |
 | /grindstone | None | Opens a virtual grindstone | `/grindstone` |
 | /hat | None | Equips the item in hand into a player's helmet slot | `/hat` |
 | /heal | None | Replenishes your health bar. | `/heal [player]` |
 | /invsee | None | Open up a player's inventory | `/invsee <player>` |
+| /itemeditor | None | Edits the Name or Lore of the item in your main hand | `/itemeditor <lore/name/reset>` |
 | /reload | None | Reloads config and lang. | `/reload` |
 | /repair | None | Repairs the item in your main hand | `/repair` |
 | /speed | None | Adjusts your fly/walk speed. | `/speed <speed> [player]` |
@@ -73,4 +77,6 @@ Note:
 | /stonecutter | None | Opens a virtual stonecutter | `/stonecutter` |
 | /time | None | Checks the current world time. | `/time` |
 | /top | None | Teleports you to the highest block at your current position. | `/top` |
+| /unalive | None | Kills the player who runs the command | `/unalive` |
+| /unenchant | None | Removes an enchantment from the item in your main hand. |`/unenchant <enchantment> |
 | /workbench | /craft | Opens a virtual workbench. | `/workbench` |
