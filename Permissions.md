@@ -68,7 +68,7 @@ General commands for various utilities and features within the game.
 | GRINDSTONE | eessentials.grindstone | Allows access to the /grindstone command |
 | HEAL | eessentials.heal.self - eessentials.heal.other | Allows access to the /heal command |
 | INVSEE | eessentials.invsee.edit - eessentials.invsee.view | Allows access to edit/view other player's inventories |
-| ITEM EDITOR | W.I.P |
+| ITEM EDITOR | eessentials.itemeditor.name - eessentials.itemeditor.lore | Allows access to the /itemeditor name or lore command |
 | RELOAD | eessentials.reload | Allows access to the /reload command |
 | REPAIR | eessentials.repair | Allows access to the /repair command |
 | SPEED | eessentials.speed.set | Allows access to the /speed command  |
