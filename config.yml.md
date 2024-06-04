@@ -69,4 +69,4 @@ Repair:
 # Migrate data from other mods into EEssentials
 # By default, this will be off. Set to True to enable importing
 Importers:
-  EssentialCommands: false```
+  EssentialCommands: false
