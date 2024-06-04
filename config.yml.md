@@ -1,4 +1,4 @@
-# DON'T TOUCH Config-Version OR THINGS WILL BREAK
+```# DON'T TOUCH Config-Version OR THINGS WILL BREAK
 Config-Version: 1.1.0
 # Disable/Enable Command Modules:
 # Useful if you don't want a certain command on your server or if another mod handles a certain command
@@ -69,4 +69,4 @@ Repair:
 # Migrate data from other mods into EEssentials
 # By default, this will be off. Set to True to enable importing
 Importers:
-  EssentialCommands: false
+  EssentialCommands: false```
