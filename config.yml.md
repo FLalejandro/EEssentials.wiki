@@ -1,4 +1,5 @@
-```# DON'T TOUCH Config-Version OR THINGS WILL BREAK
+```yml
+# DON'T TOUCH Config-Version OR THINGS WILL BREAK
 Config-Version: 1.1.0
 # Disable/Enable Command Modules:
 # Useful if you don't want a certain command on your server or if another mod handles a certain command
