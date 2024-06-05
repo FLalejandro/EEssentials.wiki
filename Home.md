@@ -49,7 +49,7 @@ EEssentials offers a range of commands to improve the player's experience, inclu
 
 ## Comprehensive Command List
 
-EEssentials provides a wide range of commands to enhance both player and admin experiences. For a complete guide on all commands, including aliases, descriptions, and syntax, please refer to our [Commands Guide](#commands-guide).
+EEssentials provides a wide range of commands to enhance both player and admin experiences. For a complete guide on all commands, including aliases, descriptions, and syntax, please refer to our [Commands Guide](https://github.com/RoanokeDevelopment/EEssentials/wiki/Commands).
 
 ## Compatibility with LuckPerms
 
