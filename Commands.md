@@ -52,6 +52,7 @@ Note:
 | ------- | ------- | ----------- | ------ |
 | /ascend | /asc | Moves you up one level. | `/ascend` |
 | /anvil | None | Opens a virtual anvil. | `/anvil` |
+| /cartography | None | Opens up a virtual Cartography Table | `/cartography` |
 | /clearinventory | /ci | Clears your inventory. | `/clearinventory [player]` |
 | /descend | /desc | Moves you down one level. | `/descend` |
 | /disposal | None | Opens a virtual trash can. | `/disposal` |
@@ -69,6 +70,7 @@ Note:
 | /heal | None | Replenishes your health bar. | `/heal [player]` |
 | /invsee | None | Open up a player's inventory | `/invsee <player>` |
 | /itemeditor | None | Edits the Name or Lore of the item in your main hand | `/itemeditor <lore/name/reset>` |
+| /loom | None | Opens up a virtual Loom | `/loom` |
 | /reload | None | Reloads config and lang. | `/reload` |
 | /repair | None | Repairs the item in your main hand | `/repair` |
 | /speed | None | Adjusts your fly/walk speed. | `/speed <speed> [player]` |
