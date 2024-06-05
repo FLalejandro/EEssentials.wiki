@@ -52,6 +52,7 @@ General commands for various utilities and features within the game.
 | ------- | ---------- | ----------- |
 | ANVIL | eessentials.anvil | Allows access to the /anvil command |
 | ASCEND | eessentials.ascend | Allows access to the /ascend command |
+| CARTOGRAPHY | eessentials.cartography | Allows access to the /cartography command |
 | CHECKTIME | eessentials.time | Allows access to the /time command |
 | CLEARINVENTORY | eessentials.clearinventory.self - eessentials.clearinventory.other | Allows access to the /clearinventory command |
 | DESCEND | eessentials.descend | Allows access to the /descend command |
@@ -69,6 +70,7 @@ General commands for various utilities and features within the game.
 | HEAL | eessentials.heal.self - eessentials.heal.other | Allows access to the /heal command |
 | INVSEE | eessentials.invsee.edit - eessentials.invsee.view | Allows access to edit/view other player's inventories |
 | ITEM EDITOR | eessentials.itemeditor.name - eessentials.itemeditor.lore | Allows access to the /itemeditor name or lore command |
+| LOOM | eessentials.loom | Allows access to the /loom command |
 | RELOAD | eessentials.reload | Allows access to the /reload command |
 | REPAIR | eessentials.repair | Allows access to the /repair command |
 | SPEED | eessentials.speed.set | Allows access to the /speed command  |
