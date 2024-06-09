@@ -33,7 +33,7 @@ These commands manage homes and spawn points within the game.
 | SETSPAWN | eessentials.setspawn | Allows access to the /setspawn command |
 | SPAWN | eessentials.spawn.self - eessentials.spawn.other | Allows access to the /spawn command |
 
-## Warp Commands
+## Warp and RTP Commands
 
 Commands for managing warp points and teleportation.
 
@@ -43,6 +43,8 @@ Commands for managing warp points and teleportation.
 | DELWARP | eessentials.warp.manage | Allows access to the /delwarp command |
 | WARP | eessentials.warp.self | Allows access to the /warp command |
 | WARPS | eessentials.warp.list | Allows access to the /warps command |
+| RANDOM TELEPORT | eessentials.rtp | Allows access to the /randomteleport command |
+| BIOME RTP | eessentials.biomertp | Allows access to the /biomertp command |
 
 ## Utility Commands
 
@@ -52,7 +54,6 @@ General commands for various utilities and features within the game.
 | ------- | ---------- | ----------- |
 | ANVIL | eessentials.anvil | Allows access to the /anvil command |
 | ASCEND | eessentials.ascend | Allows access to the /ascend command |
-| BIOME RTP | eessentials.biomertp | Allows access to the /biomertp command |
 | CARTOGRAPHY | eessentials.cartography | Allows access to the /cartography command |
 | CHECKTIME | eessentials.time | Allows access to the /time command |
 | CLEARINVENTORY | eessentials.clearinventory.self - eessentials.clearinventory.other | Allows access to the /clearinventory command |
@@ -73,7 +74,6 @@ General commands for various utilities and features within the game.
 | ITEM EDITOR | eessentials.itemeditor.name - eessentials.itemeditor.lore | Allows access to the /itemeditor name or lore command |
 | LOOM | eessentials.loom | Allows access to the /loom command |
 | RELOAD | eessentials.reload | Allows access to the /reload command |
-| RTP | eessentials.rtp | Allows access to the /rtp command |
 | REPAIR | eessentials.repair | Allows access to the /repair command |
 | SPEED | eessentials.speed.set | Allows access to the /speed command  |
 | SMITHING | eessentials.smithing | Allows access to the /smithing command |
