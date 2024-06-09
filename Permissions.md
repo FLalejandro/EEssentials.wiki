@@ -76,6 +76,8 @@ General commands for various utilities and features within the game.
 | RELOAD | eessentials.reload | Allows access to the /reload command |
 | REPAIR | eessentials.repair | Allows access to the /repair command |
 | SPEED | eessentials.speed.set | Allows access to the /speed command  |
+| SMITE | eessentials.smite | Allows access to the `/smite` command |
+| SMITE ALL | eessentials.smite.all | Allows access to the `/smite all` command |
 | SMITHING | eessentials.smithing | Allows access to the /smithing command |
 | STONECUTTER | eessentials.stonecutter | Allows access to the /stonecutter command |
 | TOP | eessentials.top | Allows access to the /top command |
