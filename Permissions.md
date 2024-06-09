@@ -52,6 +52,7 @@ General commands for various utilities and features within the game.
 | ------- | ---------- | ----------- |
 | ANVIL | eessentials.anvil | Allows access to the /anvil command |
 | ASCEND | eessentials.ascend | Allows access to the /ascend command |
+| BIOME RTP | eessentials.biomertp | Allows access to the /biomertp command |
 | CARTOGRAPHY | eessentials.cartography | Allows access to the /cartography command |
 | CHECKTIME | eessentials.time | Allows access to the /time command |
 | CLEARINVENTORY | eessentials.clearinventory.self - eessentials.clearinventory.other | Allows access to the /clearinventory command |
@@ -72,6 +73,7 @@ General commands for various utilities and features within the game.
 | ITEM EDITOR | eessentials.itemeditor.name - eessentials.itemeditor.lore | Allows access to the /itemeditor name or lore command |
 | LOOM | eessentials.loom | Allows access to the /loom command |
 | RELOAD | eessentials.reload | Allows access to the /reload command |
+| RTP | eessentials.rtp | Allows access to the /rtp command |
 | REPAIR | eessentials.repair | Allows access to the /repair command |
 | SPEED | eessentials.speed.set | Allows access to the /speed command  |
 | SMITHING | eessentials.smithing | Allows access to the /smithing command |
