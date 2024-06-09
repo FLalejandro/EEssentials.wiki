@@ -44,7 +44,8 @@ Note:
 | /setwarp | None | Sets a warp at your current location. | `/setwarp <name>` |
 | /warp | None | Teleports you to a warp point. | `/warp <name>` |
 | /warps | None | Lists all available warp points. | `/warps` |
-| /randomteleport | /rtp | Randomly teleports the player. | `/randomteleport` |
+| /randomteleport | /rtp | Randomly teleports the player. | `/randomteleport [dimension]` |
+| /biomertp | /brtp | Randomly teleports the player to the specified biome. | `/biomertp <biome>` |
 
 ## Utility Commands
 
